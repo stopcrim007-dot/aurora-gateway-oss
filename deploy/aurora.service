@@ -1,0 +1,28 @@
+[Unit]
+Description=Aurora · Dev & R&D gateway bot
+Documentation=https://github.com
+After=network-online.target
+Wants=network-online.target
+# Disable the start-rate limit: a crash loop must not end in start-limit-hit.
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+User=aurora
+WorkingDirectory=/opt/aurora
+EnvironmentFile=/opt/aurora/.env
+ExecStart=/opt/aurora/.venv/bin/python -m aurora_gateway.main
+Restart=always
+RestartSec=5
+
+# --- sandbox hardening (variant A+) ---
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/aurora/data
+PrivateTmp=true
+MemoryMax=160M
+# Do not touch neighboring services or the reverse-proxy on the target host.
+
+[Install]
+WantedBy=multi-user.target
