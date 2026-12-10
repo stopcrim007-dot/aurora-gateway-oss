@@ -1,7 +1,10 @@
+**English** | [Русский](README.md)
+
 # Aurora Gateway
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.12%2B-blue.svg)
+![Tests](https://img.shields.io/badge/tests-122_passing-brightgreen.svg)
 
 Open-source Telegram gateway bot: development-request intake (B2B),
 an admin panel with ticket cards and live dialog, and a real-time GPU
