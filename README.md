@@ -18,7 +18,7 @@ localization, strict typing and a full test suite.
 **Stack:** Python 3.12 · aiogram 3 · aiohttp · aiosqlite (WAL) ·
 pydantic v2 + pydantic-settings · structlog.
 
-Read this in Russian: [README.md](README.md)
+Read this in Russian: [README.ru.md](README.ru.md)
 
 ## Features
 
