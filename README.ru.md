@@ -1,5 +1,7 @@
 [English](README.md) | **Русский**
 
+![AURORA GATEWAY](docs/assets/banner.svg)
+
 # Aurora Gateway
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
