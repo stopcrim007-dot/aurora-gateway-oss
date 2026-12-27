@@ -324,11 +324,6 @@ all green together with `ruff check` and `mypy src`).
 | `test_proxy_notify.py`       | `PROXY_URL` wiring into the bot session, `/notify` delivery reliability |
 | `test_reliability.py`        | structlog JSON logs, polling-task crash detection                   |
 
-## License
-
-MIT — see [LICENSE](LICENSE).
----
-
 ## Aurora · Dev & R&D Ecosystem
 
 Part of an integrated open-source stack for local LLM inference, hardware telemetry, and resilient self-hosted infrastructure by [@stopcrim007-dot](https://github.com/stopcrim007-dot):
@@ -341,3 +336,7 @@ Part of an integrated open-source stack for local LLM inference, hardware teleme
 - **[auto-vps-vpn](https://github.com/stopcrim007-dot/auto-vps-vpn)** — One-command dual-stack `VLESS+REALITY` + `Hysteria 2` deployment CLI with Cloudflare Tunnel failover.
 
 **Live Station Telemetry & R&D Inquiries:** [@aurora_devbot](https://t.me/aurora_devbot) · `info@radarlot.ru`
+
+## License
+
+MIT — see [LICENSE](LICENSE).

@@ -322,11 +322,6 @@ API возвращает 503 с машиночитаемой причиной (`
 | `test_proxy_notify.py`       | wiring `PROXY_URL` в сессию бота, надёжность доставки `/notify`   |
 | `test_reliability.py`        | JSON-логи structlog, детект краша polling-таска                   |
 
-## License
-
-MIT — see [LICENSE](LICENSE).
----
-
 ## Экосистема Aurora · Dev & R&D
 
 Проект входит в единый стек инструментов для локального инференса LLM, телеметрии оборудования и отказоустойчивой инфраструктуры от [@stopcrim007-dot](https://github.com/stopcrim007-dot):
@@ -339,3 +334,7 @@ MIT — see [LICENSE](LICENSE).
 - **[auto-vps-vpn](https://github.com/stopcrim007-dot/auto-vps-vpn)** — CLI-утилита развёртывания dual-stack шлюза (`VLESS+REALITY` + `Hysteria 2`) с резервированием через Cloudflare Tunnel.
 
 **Живая телеметрия станции и запросы на R&D:** [@aurora_devbot](https://t.me/aurora_devbot) · `info@radarlot.ru`
+
+## Лицензия
+
+MIT — см. [LICENSE](LICENSE).
